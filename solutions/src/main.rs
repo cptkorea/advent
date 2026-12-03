@@ -17,11 +17,8 @@ struct Args {
 
 fn main() {
     let args = Args::parse();
-    if ![2023u32, 2024, 2025].contains(&args.year) {
-        eprintln!(
-            "Unsupported year {}, expected 2023, 2024, or 2025",
-            args.year
-        );
+    if ![2023u32, 2024, 2025, 2026].contains(&args.year) {
+        eprintln!("Unsupported year {}, expected 2023-2026", args.year);
         std::process::exit(1);
     }
     if !(1..=25).contains(&args.date) {

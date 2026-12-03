@@ -16,6 +16,7 @@ macro_rules! regex {
 pub mod y2023;
 pub mod y2024;
 pub mod y2025;
+pub mod y2026;
 
 pub fn run(year: u32, date: u8, part: u8) -> Result<PuzzleAnswer, AdventError> {
     let lines =
@@ -24,6 +25,7 @@ pub fn run(year: u32, date: u8, part: u8) -> Result<PuzzleAnswer, AdventError> {
         2023 => y2023::run_with_lines(lines, date, part),
         2024 => y2024::run_with_lines(lines, date, part),
         2025 => y2025::run_with_lines(lines, date, part),
+        2026 => y2026::run_with_lines(lines, date, part),
         _ => Err(AdventError::InputParseError(Cow::Borrowed(
             "unsupported year",
         ))),
