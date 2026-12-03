@@ -5,7 +5,7 @@ pub struct Day2;
 const COLORS: [char; 6] = ['r', 'o', 'y', 'g', 'b', 'v'];
 
 /**
- * Day 1: Dusty Shed
+ * Day 2: Fulminating Farmland
  *
  * The waypoints appear in a repeating pattern of six colors: red (r), orange (o), yellow (y), green (g), blue (b), and violet (v).
  * The robot starts at a red waypoint. So, the first few waypoints look like this: roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv...
