@@ -1,7 +1,7 @@
 [workspace]
 resolver = "2"
 
-members = ["advent-common", "solutions"]
+members = ["advent-common", "bootstrap", "solutions"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
