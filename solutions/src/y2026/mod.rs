@@ -1,6 +1,6 @@
 use super::{AdventError, PuzzleAnswer};
 
-advent_common::define_advent_registry!(1, 2);
+advent_common::define_advent_registry!(1, 2, 3);
 
 pub(crate) fn run_with_lines(
     lines: Vec<String>,
